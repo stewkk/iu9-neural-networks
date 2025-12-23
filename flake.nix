@@ -59,6 +59,10 @@
       pip install -r requirements.txt
     fi
 
+    if [ -f rk2/requirements.txt ]; then
+      pip install -r rk2/requirements.txt
+    fi
+
     python --version
   '';
         };
